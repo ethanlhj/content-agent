@@ -1,15 +1,15 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/DgFovwJNLqy/",
-  "handle": "kevvonz",
-  "generatedAt": "2026-11-27T22:11:30.905Z",
-  "format": "Hype reaction: open with high-energy news announcement, name the catalyst and the price move, tie it to broader sector sentiment, close with implied follow for more.",
-  "hookPattern": "[Person/company] just moved [ticker] [X]% and the whole [sector] trade is back.",
-  "hook": "Jensen Huang just moved NVIDIA [VERIFY] over 35% in a single session.",
+  "sourceUrl": "https://www.instagram.com/p/DgAohO4RGBa/",
+  "handle": "bdinvestingg",
+  "generatedAt": "2026-11-28T21:09:43.961Z",
+  "format": "Stat-surprise opener: lead with a counterintuitive number, explain the mechanism behind it in two beats, close with comment-bait CTA.",
+  "hookPattern": "[Surprising statistic] about [familiar topic] that most people ignore.",
+  "hook": "Most retail investors have no idea what the yield curve is actually predicting right now.",
   "beats": [
-    "That one move pulled the entire AI sector out of the red. Everything I was watching in this space is green right now.",
-    "This is what a catalyst looks like. One person, one announcement, flips market sentiment for a full sector in a day."
+    "The 2-year and 10-year Treasury spread [VERIFY] just inverted again, and historically that signal has preceded every recession in the last 50 years [VERIFY].",
+    "That does not mean sell everything. It means I am watching defensive sectors and cash flow positive names more closely than growth plays right now. Not financial advice."
   ],
-  "cta": "I'm watching a few names in the AI space closely right now. Not financial advice, do your own research. Comment 'AI' and I'll share what's on my radar.",
-  "whyOriginalWorked": "Raw, unfiltered emotional relief from a real investor gave the reel authenticity and made viewers feel the momentum shift in real time.",
-  "fullScript": "Jensen Huang just moved NVIDIA [VERIFY] over 35% in a single session. That one move pulled the entire AI sector out of the red. Everything I was watching in this space is green right now. This is what a catalyst looks like. One person, one announcement, flips market sentiment for a full sector in a day. I'm watching a few names in the AI space closely. Not financial advice, do your own research. Comment 'AI' and I'll share what's on my radar."
+  "cta": "Comment 'curve' below and I will send you my free watchlist.",
+  "whyOriginalWorked": "Led with a number that creates instant curiosity and made an abstract macro concept feel personally relevant to retail investors.",
+  "fullScript": "Most retail investors have no idea what the yield curve is actually predicting right now. The 2-year and 10-year Treasury spread [VERIFY] just inverted again, and historically that signal has preceded every recession in the last 50 years [VERIFY]. That does not mean sell everything. It means I am watching defensive sectors and cash flow positive names more closely than growth plays right now. Not financial advice. Comment 'curve' below and I will send you my free watchlist."
 }

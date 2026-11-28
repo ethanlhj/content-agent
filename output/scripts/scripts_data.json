@@ -597,5 +597,36 @@
     "cta": "I'm watching a few names in the AI space closely right now. Not financial advice, do your own research. Comment 'AI' and I'll share what's on my radar.",
     "whyOriginalWorked": "Raw, unfiltered emotional relief from a real investor gave the reel authenticity and made viewers feel the momentum shift in real time.",
     "fullScript": "Jensen Huang just moved NVIDIA [VERIFY] over 35% in a single session. That one move pulled the entire AI sector out of the red. Everything I was watching in this space is green right now. This is what a catalyst looks like. One person, one announcement, flips market sentiment for a full sector in a day. I'm watching a few names in the AI space closely. Not financial advice, do your own research. Comment 'AI' and I'll share what's on my radar."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Dfn6_ryh_xa/",
+    "handle": "kevvonz",
+    "generatedAt": "2026-11-28T21:09:33.336Z",
+    "format": "CEO drama pivot: open with the scandal headline, explain why the stock is moving, give your honest take on the risk, light competitor contrast, comment-bait CTA.",
+    "hookPattern": "[CEO name] drama just sent [ticker] down [X]% — here is what I am watching.",
+    "hook": "Nvidia is down 9% after hours and Jensen Huang's name is at the center of it.",
+    "beats": [
+      "Rumors are circulating that the board could push Jensen out, with names like Tim Cook floating as a replacement. That spooked the market fast.",
+      "Jensen is not just the CEO — he built Nvidia's culture, its AI roadmap, its entire identity. Replacing him is not a simple leadership swap, and the stock is pricing in that uncertainty right now. Not financial advice, do your own research.",
+      "AMD and Lisa Su are looking a lot more stable this week by comparison — just something worth noting."
+    ],
+    "cta": "Comment 'portfolio' and I'll send you my full watchlist for free. Follow for more breakdowns.",
+    "whyOriginalWorked": "It hijacked a trending scandal to give a fast, opinionated stock take — the drama was the hook and the thesis was the payoff.",
+    "fullScript": "Nvidia is down 9% after hours and Jensen Huang's name is at the center of it. Rumors are circulating that the board could push Jensen out, with names like Tim Cook floating as a replacement. That spooked the market fast. Jensen is not just the CEO — he built Nvidia's culture, its AI roadmap, its entire identity. Replacing him is not a simple leadership swap, and the stock is pricing in that uncertainty right now. Not financial advice, do your own research. AMD and Lisa Su are looking a lot more stable this week by comparison — just something worth noting. Comment 'portfolio' and I'll send you my full watchlist for free. Follow for more breakdowns."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgAohO4RGBa/",
+    "handle": "bdinvestingg",
+    "generatedAt": "2026-11-28T21:09:43.961Z",
+    "format": "Stat-surprise opener: lead with a counterintuitive number, explain the mechanism behind it in two beats, close with comment-bait CTA.",
+    "hookPattern": "[Surprising statistic] about [familiar topic] that most people ignore.",
+    "hook": "Most retail investors have no idea what the yield curve is actually predicting right now.",
+    "beats": [
+      "The 2-year and 10-year Treasury spread [VERIFY] just inverted again, and historically that signal has preceded every recession in the last 50 years [VERIFY].",
+      "That does not mean sell everything. It means I am watching defensive sectors and cash flow positive names more closely than growth plays right now. Not financial advice."
+    ],
+    "cta": "Comment 'curve' below and I will send you my free watchlist.",
+    "whyOriginalWorked": "Led with a number that creates instant curiosity and made an abstract macro concept feel personally relevant to retail investors.",
+    "fullScript": "Most retail investors have no idea what the yield curve is actually predicting right now. The 2-year and 10-year Treasury spread [VERIFY] just inverted again, and historically that signal has preceded every recession in the last 50 years [VERIFY]. That does not mean sell everything. It means I am watching defensive sectors and cash flow positive names more closely than growth plays right now. Not financial advice. Comment 'curve' below and I will send you my free watchlist."
   }
 ]

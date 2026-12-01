@@ -628,5 +628,35 @@
     "cta": "Comment 'curve' below and I will send you my free watchlist.",
     "whyOriginalWorked": "Led with a number that creates instant curiosity and made an abstract macro concept feel personally relevant to retail investors.",
     "fullScript": "Most retail investors have no idea what the yield curve is actually predicting right now. The 2-year and 10-year Treasury spread [VERIFY] just inverted again, and historically that signal has preceded every recession in the last 50 years [VERIFY]. That does not mean sell everything. It means I am watching defensive sectors and cash flow positive names more closely than growth plays right now. Not financial advice. Comment 'curve' below and I will send you my free watchlist."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgQMb4koED2/",
+    "handle": "joe.investss",
+    "generatedAt": "2026-12-01T04:02:51.083Z",
+    "format": "Stock verdict list: rapid-fire ticker-by-ticker verdicts (buy/wait) with one sharp reason each, filmed as a straight talking-head, closed with comment-bait CTA.",
+    "hookPattern": "[Ticker], [verdict] — here is why that call is obvious right now.",
+    "hook": "Micron is the easiest buy on my watchlist right now.",
+    "beats": [
+      "HBM memory is sold out through 2027 and every AI model runs on it. Coherent and [VERIFY: Nevius] are on my watchlist too — optics and AI compute rentals are not slowing down, and [VERIFY: Nevius] already has 40 billion in signed contracts.",
+      "I am staying away from Nike, Lulu Lemon, and Sofi [VERIFY]. Nike is down 42% with slowing revenue, Lulu cut guidance twice. Sandisk is interesting though — 90 billion in backlog and over 70% off its highs. Not financial advice, do your own research."
+    ],
+    "cta": "Comment 'stocks' and I'll send you my full portfolio for free. Follow for more breakdowns.",
+    "whyOriginalWorked": "Rapid verdict stacking creates compulsive watch-through because viewers stay to hear their own holdings called.",
+    "fullScript": "Micron is the easiest buy on my watchlist right now. HBM memory is sold out through 2027 and every AI model runs on it. Coherent and [VERIFY: Nevius] are on my radar too — optics and AI compute rentals are not slowing, and [VERIFY: Nevius] already has 40 billion in signed contracts. I am staying away from Nike and Lulu Lemon. Nike is down 42% with slowing revenue, Lulu cut guidance twice. Sandisk has 90 billion in backlog and sits 70% off its highs. Not financial advice. Comment 'stocks' and I'll send you my full portfolio free. Follow for more."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgFkzAMNwiK/",
+    "handle": "charan.invests",
+    "generatedAt": "2026-12-01T04:03:03.120Z",
+    "format": "Breaking news recap: open with the surprising reversal, give the compressed timeline of events, explain why the board had no real choice, close with a follow CTA.",
+    "hookPattern": "[Person] just came back to [Company/Role] after [dramatic exit] — here is the compressed timeline.",
+    "hook": "The CEO of NVIDIA [VERIFY] just got voted back in by the board after leaving 11 days ago.",
+    "beats": [
+      "He quit, then told the board six days later he was done for good. The board voted unanimously to bring him back today.",
+      "They had no real options. The other candidates [VERIFY] either turned it down or were seen as a risk to the company."
+    ],
+    "cta": "This is what I am watching right now, not financial advice. Follow for daily market updates.",
+    "whyOriginalWorked": "The rapid-fire timeline with specific day counts created urgency and made the story feel like breaking news the viewer had to watch now.",
+    "fullScript": "The CEO of NVIDIA [VERIFY] just got voted back in by the board after leaving 11 days ago. He quit, then told them six days later he was never returning. Today the board voted unanimously to bring him back. They had no real options. The other candidates [VERIFY] either turned the role down or were seen as a serious risk to the company. This is what I am watching right now, not financial advice. Follow for daily market updates."
   }
 ]

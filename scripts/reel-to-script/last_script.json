@@ -1,15 +1,16 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/DgFkzAMNwiK/",
+  "sourceUrl": "https://www.instagram.com/p/DgVCxFfxcjY/",
   "handle": "charan.invests",
-  "generatedAt": "2026-12-01T04:03:03.120Z",
-  "format": "Breaking news recap: open with the surprising reversal, give the compressed timeline of events, explain why the board had no real choice, close with a follow CTA.",
-  "hookPattern": "[Person] just came back to [Company/Role] after [dramatic exit] — here is the compressed timeline.",
-  "hook": "The CEO of NVIDIA [VERIFY] just got voted back in by the board after leaving 11 days ago.",
+  "generatedAt": "2026-12-02T11:56:50.804Z",
+  "format": "Leaked or insider document reveal: tease the source and its credibility, present 2-3 specific bold claims with numbers, add a credibility check on the source, comment-bait CTA.",
+  "hookPattern": "A private [document/letter/report] for [audience] just leaked, and it says [shocking claim].",
+  "hook": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth.",
   "beats": [
-    "He quit, then told the board six days later he was done for good. The board voted unanimously to bring him back today.",
-    "They had no real options. The other candidates [VERIFY] either turned it down or were seen as a risk to the company."
+    "Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in annual revenue that same year.",
+    "His Anthropic [VERIFY] revenue call is $600 billion, versus Wall Street consensus around $200 billion. He also sees Nvidia GPU rental prices going from roughly $5 per hour today to $100. But he thinks Nvidia itself, plus around 400 S&P 500 companies, could end up worthless as AI replaces their workers and patents.",
+    "One thing worth knowing: his reported 88% return is delayed a quarter, so his current performance is likely negative. This is what I am watching, not financial advice."
   ],
-  "cta": "This is what I am watching right now, not financial advice. Follow for daily market updates.",
-  "whyOriginalWorked": "The rapid-fire timeline with specific day counts created urgency and made the story feel like breaking news the viewer had to watch now.",
-  "fullScript": "The CEO of NVIDIA [VERIFY] just got voted back in by the board after leaving 11 days ago. He quit, then told them six days later he was never returning. Today the board voted unanimously to bring him back. They had no real options. The other candidates [VERIFY] either turned the role down or were seen as a serious risk to the company. This is what I am watching right now, not financial advice. Follow for daily market updates."
+  "cta": "Comment AI below and I will send you the free summary inside my Discord.",
+  "whyOriginalWorked": "The leaked-document framing created instant curiosity, and stacking increasingly extreme numbers kept viewers watching to see how far the claims would go.",
+  "fullScript": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth. Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in revenue that year. His Anthropic [VERIFY] revenue call is $600 billion versus Wall Street at $200 billion. He sees Nvidia GPU rentals go from $5 per hour to $100, but still thinks Nvidia and roughly 400 S&P 500 companies end up worthless. One caveat: his 88% return figure is delayed a quarter, so his current performance is probably negative. This is what I am watching, not financial advice. Comment AI below and I will send you the free summary inside my Discord."
 }

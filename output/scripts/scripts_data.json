@@ -658,5 +658,52 @@
     "cta": "This is what I am watching right now, not financial advice. Follow for daily market updates.",
     "whyOriginalWorked": "The rapid-fire timeline with specific day counts created urgency and made the story feel like breaking news the viewer had to watch now.",
     "fullScript": "The CEO of NVIDIA [VERIFY] just got voted back in by the board after leaving 11 days ago. He quit, then told them six days later he was never returning. Today the board voted unanimously to bring him back. They had no real options. The other candidates [VERIFY] either turned the role down or were seen as a serious risk to the company. This is what I am watching right now, not financial advice. Follow for daily market updates."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgbK56ltBBG/",
+    "handle": "charan.invests",
+    "generatedAt": "2026-12-02T11:55:44.746Z",
+    "format": "Legacy stat drop: open with a death or milestone news hook, convert a famous person's track record into a jaw-dropping dollar comparison, contrast it against a benchmark, close with a tribute or lesson CTA.",
+    "hookPattern": "If you gave [famous person] $[amount] in [year], you would have [result] today.",
+    "hook": "Warren Buffett just passed away at 96, and a thousand dollars with him in 1965 turned into $40 million.",
+    "beats": [
+      "That same thousand dollars in the S&P 500 over the same period? About $400,000. Good number. But not $40 million.",
+      "He compounded at roughly 20% a year for 60 years, nearly double what the broader market produced. That gap is what separates the greatest investor who ever lived from everyone else."
+    ],
+    "cta": "Not financial advice, but I'm watching BRK [VERIFY] closely right now. Comment 'Berkshire' and I'll send you what I'm looking at. Follow for more.",
+    "whyOriginalWorked": "It made abstract investing greatness concrete by anchoring Buffett's legacy to a single $1,000 number anyone can visualize.",
+    "fullScript": "Warren Buffett just passed away at 96, and a thousand dollars with him in 1965 turned into $40 million. That same thousand dollars in the S&P 500 over the same period? About $400,000. Good number. But not $40 million. He compounded at roughly 20% a year for 60 years, nearly double what the broader market produced. That gap is what separates the greatest investor who ever lived from everyone else. Not financial advice, but I'm watching BRK [VERIFY] closely right now. Comment 'Berkshire' and I'll send you what I'm looking at. Follow for more."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DfYV8UIh6UJ/",
+    "handle": "kevvonz",
+    "generatedAt": "2026-12-02T11:56:20.843Z",
+    "format": "Personal war story: open with a past financial trauma, connect it to current market pain, state a core investing principle with a real position as proof, close with a risk-profile reality check and follow CTA.",
+    "hookPattern": "The last time I felt this [extreme emotion] was [specific past event] — and here is why that matters right now.",
+    "hook": "I lost my entire crypto stack to a liquidation call and Bitcoin was at $3,000 five years before it hit $126,000 [VERIFY].",
+    "beats": [
+      "That wipeout taught me one rule: no leverage, long time horizons, strong fundamentals. My AMD position averaged at $123 [VERIFY] when the crowd called it garbage — still up 28% [VERIFY] through today's drop.",
+      "19 out of 19 times [VERIFY] the market finished green one year after midterm elections. Volatility is the price of long-term returns, not a signal to sell.",
+      "Your risk profile matters. I am 19 with no dependents so I hold through the pain. If you have a family counting on you, the S&P 500 ETF route looks very different. Not financial advice."
+    ],
+    "cta": "Comment 'portfolio' and follow for more breakdowns.",
+    "whyOriginalWorked": "Raw physical-pain language paired with a real losing-to-winning position made the abstract concept of holding through drawdowns feel visceral and credible.",
+    "fullScript": "I lost my entire crypto stack to a liquidation call and Bitcoin was at $3,000 five years before it hit $126,000 [VERIFY]. That wipeout taught me one rule: no leverage, long time horizons, strong fundamentals. My AMD position averaged $123 [VERIFY] when the crowd called it garbage and I am still up 28% [VERIFY] through today's drop. 19 out of 19 times [VERIFY] the market finished green one year after midterm elections. Volatility is the price of long-term returns, not a signal to sell. Your risk profile matters though. I am 19 with no dependents so I hold through the pain. If you have a family counting on you, the S&P 500 ETF route looks very different. Not financial advice. Comment 'portfolio' and follow for more breakdowns."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgVCxFfxcjY/",
+    "handle": "charan.invests",
+    "generatedAt": "2026-12-02T11:56:50.804Z",
+    "format": "Leaked or insider document reveal: tease the source and its credibility, present 2-3 specific bold claims with numbers, add a credibility check on the source, comment-bait CTA.",
+    "hookPattern": "A private [document/letter/report] for [audience] just leaked, and it says [shocking claim].",
+    "hook": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth.",
+    "beats": [
+      "Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in annual revenue that same year.",
+      "His Anthropic [VERIFY] revenue call is $600 billion, versus Wall Street consensus around $200 billion. He also sees Nvidia GPU rental prices going from roughly $5 per hour today to $100. But he thinks Nvidia itself, plus around 400 S&P 500 companies, could end up worthless as AI replaces their workers and patents.",
+      "One thing worth knowing: his reported 88% return is delayed a quarter, so his current performance is likely negative. This is what I am watching, not financial advice."
+    ],
+    "cta": "Comment AI below and I will send you the free summary inside my Discord.",
+    "whyOriginalWorked": "The leaked-document framing created instant curiosity, and stacking increasingly extreme numbers kept viewers watching to see how far the claims would go.",
+    "fullScript": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth. Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in revenue that year. His Anthropic [VERIFY] revenue call is $600 billion versus Wall Street at $200 billion. He sees Nvidia GPU rentals go from $5 per hour to $100, but still thinks Nvidia and roughly 400 S&P 500 companies end up worthless. One caveat: his 88% return figure is delayed a quarter, so his current performance is probably negative. This is what I am watching, not financial advice. Comment AI below and I will send you the free summary inside my Discord."
   }
 ]

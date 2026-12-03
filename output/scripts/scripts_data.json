@@ -705,5 +705,36 @@
     "cta": "Comment AI below and I will send you the free summary inside my Discord.",
     "whyOriginalWorked": "The leaked-document framing created instant curiosity, and stacking increasingly extreme numbers kept viewers watching to see how far the claims would go.",
     "fullScript": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth. Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in revenue that year. His Anthropic [VERIFY] revenue call is $600 billion versus Wall Street at $200 billion. He sees Nvidia GPU rentals go from $5 per hour to $100, but still thinks Nvidia and roughly 400 S&P 500 companies end up worthless. One caveat: his 88% return figure is delayed a quarter, so his current performance is probably negative. This is what I am watching, not financial advice. Comment AI below and I will send you the free summary inside my Discord."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgcwI6zIJ8X/",
+    "handle": "joe.investss",
+    "generatedAt": "2026-12-03T15:59:46.958Z",
+    "format": "Expert quote pivot: open with a credible claim that reframes a popular assumption, list 3 stocks tied to that thesis with one revenue or growth stat each, close with comment-bait CTA.",
+    "hookPattern": "Everyone is focused on [obvious thing]. The real bottleneck is [overlooked thing].",
+    "hook": "Everyone is buying AI chip stocks. The actual constraint is power and cooling.",
+    "beats": [
+      "Elon flagged this directly: power demand from AI chips is so high that data centers cannot wait for grid infrastructure to catch up. Three names I am watching, not financial advice.",
+      "Bloom Energy makes on-site fuel cells for data centers. Revenue hit 1.24 billion [VERIFY], up 138%, with 250 million in net income [VERIFY]. Vistra is the largest competitive power generator in the US, 40-plus gigawatts of capacity, with a 20-year nuclear deal with Meta [VERIFY]. Revenue last quarter was 6.35 billion, up 28% [VERIFY].",
+      "Vertiv builds the actual cooling systems inside data centers. Last quarter, 4.3 billion in revenue, up 61%, net income up 92%, and organic orders more than doubled [VERIFY]."
+    ],
+    "cta": "Comment POWER and I will send you my full portfolio for free. Follow for more breakdowns.",
+    "whyOriginalWorked": "The expert-quote hook creates instant authority, then the three-part list gives viewers a concrete, actionable takeaway they can screenshot and act on.",
+    "fullScript": "Everyone is buying AI chip stocks. The actual constraint is power and cooling. Elon flagged this directly: power demand is so high that data centers cannot wait for grid infrastructure. Not financial advice, but here are three names I am watching. Bloom Energy makes on-site fuel cells for data centers. Revenue hit 1.24 billion [VERIFY], up 138%. Vistra is the largest competitive power generator in the US with a 20-year nuclear deal with Meta [VERIFY]. Six point three five billion in revenue last quarter, up 28% [VERIFY]. Vertiv builds the cooling systems that go inside data centers. Revenue up 61%, net income up 92%, and organic orders more than doubled [VERIFY]. Comment POWER and I will send you my full portfolio for free. Follow for more."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Dfk_KR6v9Rt/",
+    "handle": "kevvonz",
+    "generatedAt": "2026-12-03T16:00:40.918Z",
+    "format": "Bag-hold defense: open with a painful loss stat, name the bad numbers fast, explain the strategic reason you are holding or buying more, zoom out to a long-term comps argument, CTA to a free community.",
+    "hookPattern": "I am down [X]% on [TICKER] and I am buying more.",
+    "hook": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more.",
+    "beats": [
+      "Gross margins dropped from 74% to 57% and they lost subscribers. The numbers were rough. But the company spent this quarter integrating acquisitions and launching peptides, so they cut marketing on purpose. You do not spend millions promoting products that are not ready.",
+      "At a $4 billion market cap, Hims [VERIFY] is tiny next to Eli Lilly, a trillion-dollar company they are partnered with. Nvidia crashed 50% or more seven separate times. Early volatility is the price of a long runway."
+    ],
+    "cta": "Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist.",
+    "whyOriginalWorked": "The creator weaponized a fresh personal loss as the hook, then flipped the negative into a thesis, making viewers feel like insiders on a live investing decision.",
+    "fullScript": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more. Gross margins fell from 74% to 57% and they lost subscribers this quarter. But the company cut marketing on purpose while integrating new acquisitions and getting peptides ready to launch. You do not blow millions on ads before your product is fully built. At a $4 billion market cap, Hims [VERIFY] is a tiny company partnered with Eli Lilly, which is worth over a trillion dollars. Nvidia crashed more than 50% seven separate times. Selling early is how you miss the whole return. Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist."
   }
 ]

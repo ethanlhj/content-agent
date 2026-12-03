@@ -1,16 +1,15 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/DgVCxFfxcjY/",
-  "handle": "charan.invests",
-  "generatedAt": "2026-12-02T11:56:50.804Z",
-  "format": "Leaked or insider document reveal: tease the source and its credibility, present 2-3 specific bold claims with numbers, add a credibility check on the source, comment-bait CTA.",
-  "hookPattern": "A private [document/letter/report] for [audience] just leaked, and it says [shocking claim].",
-  "hook": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth.",
+  "sourceUrl": "https://www.instagram.com/p/Dfk_KR6v9Rt/",
+  "handle": "kevvonz",
+  "generatedAt": "2026-12-03T16:00:40.918Z",
+  "format": "Bag-hold defense: open with a painful loss stat, name the bad numbers fast, explain the strategic reason you are holding or buying more, zoom out to a long-term comps argument, CTA to a free community.",
+  "hookPattern": "I am down [X]% on [TICKER] and I am buying more.",
+  "hook": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more.",
   "beats": [
-    "Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in annual revenue that same year.",
-    "His Anthropic [VERIFY] revenue call is $600 billion, versus Wall Street consensus around $200 billion. He also sees Nvidia GPU rental prices going from roughly $5 per hour today to $100. But he thinks Nvidia itself, plus around 400 S&P 500 companies, could end up worthless as AI replaces their workers and patents.",
-    "One thing worth knowing: his reported 88% return is delayed a quarter, so his current performance is likely negative. This is what I am watching, not financial advice."
+    "Gross margins dropped from 74% to 57% and they lost subscribers. The numbers were rough. But the company spent this quarter integrating acquisitions and launching peptides, so they cut marketing on purpose. You do not spend millions promoting products that are not ready.",
+    "At a $4 billion market cap, Hims [VERIFY] is tiny next to Eli Lilly, a trillion-dollar company they are partnered with. Nvidia crashed 50% or more seven separate times. Early volatility is the price of a long runway."
   ],
-  "cta": "Comment AI below and I will send you the free summary inside my Discord.",
-  "whyOriginalWorked": "The leaked-document framing created instant curiosity, and stacking increasingly extreme numbers kept viewers watching to see how far the claims would go.",
-  "fullScript": "A private 160-page investor letter just leaked, and the author thinks AI creates and destroys $500 trillion in wealth. Leopold Aschenbrenner [VERIFY spelling] wrote this for his investors only. His timeline: AI builds better AI by 2027, superintelligence arrives 2028, and AI labs combined clear $1 trillion in revenue that year. His Anthropic [VERIFY] revenue call is $600 billion versus Wall Street at $200 billion. He sees Nvidia GPU rentals go from $5 per hour to $100, but still thinks Nvidia and roughly 400 S&P 500 companies end up worthless. One caveat: his 88% return figure is delayed a quarter, so his current performance is probably negative. This is what I am watching, not financial advice. Comment AI below and I will send you the free summary inside my Discord."
+  "cta": "Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist.",
+  "whyOriginalWorked": "The creator weaponized a fresh personal loss as the hook, then flipped the negative into a thesis, making viewers feel like insiders on a live investing decision.",
+  "fullScript": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more. Gross margins fell from 74% to 57% and they lost subscribers this quarter. But the company cut marketing on purpose while integrating new acquisitions and getting peptides ready to launch. You do not blow millions on ads before your product is fully built. At a $4 billion market cap, Hims [VERIFY] is a tiny company partnered with Eli Lilly, which is worth over a trillion dollars. Nvidia crashed more than 50% seven separate times. Selling early is how you miss the whole return. Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist."
 }

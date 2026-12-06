@@ -1,15 +1,16 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/Dfk_KR6v9Rt/",
-  "handle": "kevvonz",
-  "generatedAt": "2026-12-03T16:00:40.918Z",
-  "format": "Bag-hold defense: open with a painful loss stat, name the bad numbers fast, explain the strategic reason you are holding or buying more, zoom out to a long-term comps argument, CTA to a free community.",
-  "hookPattern": "I am down [X]% on [TICKER] and I am buying more.",
-  "hook": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more.",
+  "sourceUrl": "https://www.instagram.com/p/Df4583Ny7jH/",
+  "handle": "charan.invests",
+  "generatedAt": "2026-12-06T21:27:04.721Z",
+  "format": "Narrative tension flip: open with a feared outcome, name the key person who changed the story, deliver 2-3 concrete data points that reframe the narrative, close with what it means going forward.",
+  "hookPattern": "Everyone thought [person/event] was going to [feared outcome]. Here is why [contrarian result] happened instead.",
+  "hook": "Everyone thought NVIDIA's CFO switch would kill the NeoCloud deals. It didn't.",
   "beats": [
-    "Gross margins dropped from 74% to 57% and they lost subscribers. The numbers were rough. But the company spent this quarter integrating acquisitions and launching peptides, so they cut marketing on purpose. You do not spend millions promoting products that are not ready.",
-    "At a $4 billion market cap, Hims [VERIFY] is tiny next to Eli Lilly, a trillion-dollar company they are partnered with. Nvidia crashed 50% or more seven separate times. Early volatility is the price of a long runway."
+    "Colette Cress actually co-wrote the original NeoCloud funding strategy, so she was never going to cut it. NVIDIA has around 32 billion [VERIFY] in financing agreements with these AI infrastructure companies, but the guarantees only trigger once partners raise capital and finish building. If a project stalls, NVIDIA holds nothing.",
+    "On the earnings call an analyst pushed her directly on this. Her answer: 'Is it new? No. Do we change anything? No.' Demand still exceeds supply. Vera Rubin pulled in nearly 20 billion its first quarter, and NVIDIA guided 130 billion in revenue next quarter.",
+    "I'm watching how NeoCloud names like CoreWeave [VERIFY] respond to this. Not financial advice, just what I track."
   ],
-  "cta": "Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist.",
-  "whyOriginalWorked": "The creator weaponized a fresh personal loss as the hook, then flipped the negative into a thesis, making viewers feel like insiders on a live investing decision.",
-  "fullScript": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more. Gross margins fell from 74% to 57% and they lost subscribers this quarter. But the company cut marketing on purpose while integrating new acquisitions and getting peptides ready to launch. You do not blow millions on ads before your product is fully built. At a $4 billion market cap, Hims [VERIFY] is a tiny company partnered with Eli Lilly, which is worth over a trillion dollars. Nvidia crashed more than 50% seven separate times. Selling early is how you miss the whole return. Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist."
+  "cta": "Follow and comment 'cloud' if you want my full portfolio breakdown for free.",
+  "whyOriginalWorked": "It built suspense around a leadership change, then resolved it with a direct quote and hard numbers, making a complex supply-chain story feel personal and conclusive.",
+  "fullScript": "Everyone thought NVIDIA's CFO switch would kill the NeoCloud deals. It didn't. Colette Cress co-wrote the original NeoCloud funding strategy herself, so she was never cutting it. NVIDIA holds around 32 billion [VERIFY] in financing agreements, but those guarantees only trigger once partners actually raise money and build the data center. If a project stalls, NVIDIA owes nothing. An analyst pushed her on this directly. Her answer: 'Is it new? No. Do we change anything? No.' Vera Rubin brought in nearly 20 billion its first quarter and they guided 130 billion next quarter. I'm watching NeoCloud names like CoreWeave [VERIFY] closely. Not financial advice. Comment 'cloud' below and follow for my full portfolio breakdown free."
 }

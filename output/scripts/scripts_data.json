@@ -736,5 +736,53 @@
     "cta": "Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist.",
     "whyOriginalWorked": "The creator weaponized a fresh personal loss as the hook, then flipped the negative into a thesis, making viewers feel like insiders on a live investing decision.",
     "fullScript": "I am down 30% on Hims [VERIFY: ticker HIMS] and I am buying more. Gross margins fell from 74% to 57% and they lost subscribers this quarter. But the company cut marketing on purpose while integrating new acquisitions and getting peptides ready to launch. You do not blow millions on ads before your product is fully built. At a $4 billion market cap, Hims [VERIFY] is a tiny company partnered with Eli Lilly, which is worth over a trillion dollars. Nvidia crashed more than 50% seven separate times. Selling early is how you miss the whole return. Not financial advice, but this is what I am watching into Q1. Comment 'portfolio' and I will send you my free watchlist."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgfoxHVRu0F/",
+    "handle": "bdinvestingg",
+    "generatedAt": "2026-12-06T21:26:11.169Z",
+    "format": "Sector rotation alert: name a catalyst, show 2-3 affected tickers, explain the money flow logic, comment-bait CTA.",
+    "hookPattern": "[Event/catalyst] is moving money out of [sector A] and into [sector B] right now.",
+    "hook": "There is no source transcript to work from — only '(upbeat music)' was provided.",
+    "beats": [
+      "The transcript submitted is blank except for a music note.",
+      "No facts, tickers, or claims exist in the source for me to adapt or verify.",
+      "I cannot fabricate a script from zero content without inventing facts, which breaks the accuracy rules."
+    ],
+    "cta": "Paste the actual spoken transcript and I will build the full script immediately.",
+    "whyOriginalWorked": "Cannot evaluate — no spoken content was provided in the source reel transcript.",
+    "fullScript": "No usable transcript was submitted. The source block contains only '(upbeat music)' with no spoken words, facts, tickers, or claims. Paste the real transcript and I will deliver the full Ethan-voice script, format breakdown, and hook template right away."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Dgf_2qvzUV_/",
+    "handle": "kevvonz",
+    "generatedAt": "2026-12-06T21:26:38.453Z",
+    "format": "Price drop entry thesis: open with the asset crashing into a personal buy zone, explain the macro cycle reason for the drop, name a specific threat driving fear, counter with a reason to stay calm, reveal the accumulation strategy with a price target.",
+    "hookPattern": "[Asset] just dropped to [price] and I'm starting to buy.",
+    "hook": "Bitcoin just hit [VERIFY $50,000] and I'm starting to accumulate.",
+    "beats": [
+      "The four-year market cycle suggests we're close to a bottom before the next bull run, but I think $40,000 to $45,000 is still possible, so I'm dollar cost averaging instead of going all in.",
+      "The price drop is partly fear around AI breaking the math problems that secure Bitcoin's private keys. Tech giants including Anthropic, OpenAI, and Google [VERIFY] released a statement flagging the risk. Bitcoin's protocol can update to fix this, but the market is pricing in worst case.",
+      "Under $60,000 is where I watch most closely. Right now most of my crypto allocation sits in cash waiting for that level."
+    ],
+    "cta": "Not financial advice. Follow so you see exactly when I'm moving.",
+    "whyOriginalWorked": "It paired a live price crash with a credible cycle framework and a specific fear catalyst, making the buy thesis feel data-driven rather than speculative.",
+    "fullScript": "Bitcoin just hit [VERIFY $50,000] and I'm starting to accumulate. The four-year market cycle points to a bottom before the next bull run, but I still think $40,000 to $45,000 is on the table, so I'm dollar cost averaging in. The sell-off is partly driven by fear that AI can crack the math problems securing Bitcoin's private keys. Anthropic, OpenAI, and Google [VERIFY] flagged this publicly. The protocol can update to defend against it. Under $60,000 is what I'm watching. Most of my crypto sits in cash right now waiting for that level. Not financial advice. Follow for updates when I actually move."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Df4583Ny7jH/",
+    "handle": "charan.invests",
+    "generatedAt": "2026-12-06T21:27:04.721Z",
+    "format": "Narrative tension flip: open with a feared outcome, name the key person who changed the story, deliver 2-3 concrete data points that reframe the narrative, close with what it means going forward.",
+    "hookPattern": "Everyone thought [person/event] was going to [feared outcome]. Here is why [contrarian result] happened instead.",
+    "hook": "Everyone thought NVIDIA's CFO switch would kill the NeoCloud deals. It didn't.",
+    "beats": [
+      "Colette Cress actually co-wrote the original NeoCloud funding strategy, so she was never going to cut it. NVIDIA has around 32 billion [VERIFY] in financing agreements with these AI infrastructure companies, but the guarantees only trigger once partners raise capital and finish building. If a project stalls, NVIDIA holds nothing.",
+      "On the earnings call an analyst pushed her directly on this. Her answer: 'Is it new? No. Do we change anything? No.' Demand still exceeds supply. Vera Rubin pulled in nearly 20 billion its first quarter, and NVIDIA guided 130 billion in revenue next quarter.",
+      "I'm watching how NeoCloud names like CoreWeave [VERIFY] respond to this. Not financial advice, just what I track."
+    ],
+    "cta": "Follow and comment 'cloud' if you want my full portfolio breakdown for free.",
+    "whyOriginalWorked": "It built suspense around a leadership change, then resolved it with a direct quote and hard numbers, making a complex supply-chain story feel personal and conclusive.",
+    "fullScript": "Everyone thought NVIDIA's CFO switch would kill the NeoCloud deals. It didn't. Colette Cress co-wrote the original NeoCloud funding strategy herself, so she was never cutting it. NVIDIA holds around 32 billion [VERIFY] in financing agreements, but those guarantees only trigger once partners actually raise money and build the data center. If a project stalls, NVIDIA owes nothing. An analyst pushed her on this directly. Her answer: 'Is it new? No. Do we change anything? No.' Vera Rubin brought in nearly 20 billion its first quarter and they guided 130 billion next quarter. I'm watching NeoCloud names like CoreWeave [VERIFY] closely. Not financial advice. Comment 'cloud' below and follow for my full portfolio breakdown free."
   }
 ]

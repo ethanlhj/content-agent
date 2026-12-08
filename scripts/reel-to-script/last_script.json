@@ -1,16 +1,16 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/Df4583Ny7jH/",
-  "handle": "charan.invests",
-  "generatedAt": "2026-12-06T21:27:04.721Z",
-  "format": "Narrative tension flip: open with a feared outcome, name the key person who changed the story, deliver 2-3 concrete data points that reframe the narrative, close with what it means going forward.",
-  "hookPattern": "Everyone thought [person/event] was going to [feared outcome]. Here is why [contrarian result] happened instead.",
-  "hook": "Everyone thought NVIDIA's CFO switch would kill the NeoCloud deals. It didn't.",
+  "sourceUrl": "https://www.instagram.com/p/DfpRg2BIiFC/",
+  "handle": "joe.investss",
+  "generatedAt": "2026-12-08T03:06:42.642Z",
+  "format": "Stat-stacked thesis: open with a striking historical stat to establish credibility, layer 2-3 supporting data points that build the case, then reveal a numbered list of specific tickers or assets tied to the thesis, close with comment-bait CTA.",
+  "hookPattern": "In every [time period / market event], the market has [done X] — [number] out of [number] times.",
+  "hook": "Every single midterm election cycle, the market has rallied an average of 19% in the following 12 months — 21 out of 21 times.",
   "beats": [
-    "Colette Cress actually co-wrote the original NeoCloud funding strategy, so she was never going to cut it. NVIDIA has around 32 billion [VERIFY] in financing agreements with these AI infrastructure companies, but the guarantees only trigger once partners raise capital and finish building. If a project stalls, NVIDIA holds nothing.",
-    "On the earnings call an analyst pushed her directly on this. Her answer: 'Is it new? No. Do we change anything? No.' Demand still exceeds supply. Vera Rubin pulled in nearly 20 billion its first quarter, and NVIDIA guided 130 billion in revenue next quarter.",
-    "I'm watching how NeoCloud names like CoreWeave [VERIFY] respond to this. Not financial advice, just what I track."
+    "Midterm years also carry the worst drawdown of the four-year presidential cycle, averaging a 19% pullback versus 12% in other years, with that low typically hitting in October.",
+    "Three names I'm watching right now — not financial advice. Micron [VERIFY ticker: MU]: down 40% from highs, 75% of 2027 memory supply already sold out, shortage extends into 2028. Nebius [VERIFY ticker]: 454% revenue growth last quarter, $3 billion in recurring revenue, renting compute that every AI company needs. Lumentum [VERIFY ticker: LITE]: makes optical transceivers connecting AI data centers, sold out through 2029, still can't meet 70% of customer demand.",
+    "These are on my watchlist because the cycle setup plus the fundamental bottlenecks line up — but do your own research before touching any of them."
   ],
-  "cta": "Follow and comment 'cloud' if you want my full portfolio breakdown for free.",
-  "whyOriginalWorked": "It built suspense around a leadership change, then resolved it with a direct quote and hard numbers, making a complex supply-chain story feel personal and conclusive.",
-  "fullScript": "Everyone thought NVIDIA's CFO switch would kill the NeoCloud deals. It didn't. Colette Cress co-wrote the original NeoCloud funding strategy herself, so she was never cutting it. NVIDIA holds around 32 billion [VERIFY] in financing agreements, but those guarantees only trigger once partners actually raise money and build the data center. If a project stalls, NVIDIA owes nothing. An analyst pushed her on this directly. Her answer: 'Is it new? No. Do we change anything? No.' Vera Rubin brought in nearly 20 billion its first quarter and they guided 130 billion next quarter. I'm watching NeoCloud names like CoreWeave [VERIFY] closely. Not financial advice. Comment 'cloud' below and follow for my full portfolio breakdown free."
+  "cta": "Comment 'stocks' and I'll send you my full portfolio for free — and follow for more breakdowns like this.",
+  "whyOriginalWorked": "Stacking a bulletproof historical stat (21 for 21) up front buys instant credibility, making the ticker picks feel like logical conclusions rather than speculation.",
+  "fullScript": "Every single midterm election cycle, the market has rallied an average of 19% in the following 12 months — 21 out of 21 times. Midterm years also carry the worst drawdown of the four-year cycle, averaging a 19% pullback versus 12% in other years, with that low typically hitting in October — which lines up with what we just saw. Three names I'm watching — not financial advice. Micron [VERIFY: MU], down 40% from highs with 75% of 2027 memory already sold out into 2028. Nebius [VERIFY], 454% growth last quarter and $3 billion recurring revenue renting compute to AI. Lumentum [VERIFY: LITE], sold out through 2029 and still short 70% of customer demand. Comment 'stocks' and I'll send you my full portfolio for free."
 }

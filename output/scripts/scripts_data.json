@@ -879,5 +879,35 @@
     "cta": "Not financial advice, but I am watching AI infrastructure names closely right now. Comment 'rates' and I will send you my full watchlist for free. Follow for more.",
     "whyOriginalWorked": "It built urgency by stacking a historical parallel, a live data point, and a sector-specific chain reaction into one tight narrative that made the rate hike feel personally threatening to retail investors holding AI stocks.",
     "fullScript": "The Fed raising rates right now could trigger the same crash we saw in 2018. Jerome Powell hiked in December 2018 and the market sold off hard. Gas has dropped from $4.56 to $3.50, inflation prints at 3.7% this month and 3.5% in January, heading to 2.7% by 2027. It is already cooling. Higher rates now make no sense. The real risk is AI. These companies borrow to build data centers and buy chips. More expensive debt means less construction, fewer chip orders, bubble pop, recession. Not financial advice, but I am watching AI infrastructure names closely. Comment 'rates' below and I will send you my free watchlist. Follow for more."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Dgx9EngTOxv/",
+    "handle": "bdinvestingg",
+    "generatedAt": "2026-12-15T10:56:50.445Z",
+    "format": "Historical parallel: anchor on a famous past trade with a specific dollar outcome, reveal the painful volatility that made it hard to hold, draw a direct comparison to a current stock or sector, close with a valuation-based argument for why it may be early.",
+    "hookPattern": "A $[amount] bet on [past stock] in [year] turned into [outcome]. Here is why [current stock/sector] might be the same setup.",
+    "hook": "$10,000 in Cisco at 80 cents in 1994 became a million dollars by 2000.",
+    "beats": [
+      "Getting there was brutal. Cisco dropped 45 to 50 percent multiple times because the market kept calling the internet a bubble, and most investors sold before it ever hit $80.",
+      "Cisco only actually crashed when its PE hit 214. Right now NVIDIA [VERIFY] and Micron [VERIFY] are sitting at PEs of roughly 15 and 5. That is nowhere near bubble territory, especially with AI demand still growing and both companies generating billions in profit."
+    ],
+    "cta": "This is not financial advice, but I am watching both names closely. Follow for more breakdowns and comment 'AI' if you want to see what else is on my watchlist.",
+    "whyOriginalWorked": "The specific dollar transformation hook ($10k to $1M) creates instant curiosity, then the historical pain points build credibility and earn the present-day comparison.",
+    "fullScript": "$10,000 in Cisco at 80 cents in 1994 became a million dollars by 2000. Getting there was brutal. Cisco dropped 45 to 50 percent multiple times because the market kept calling the internet a bubble, and most investors sold before it ever hit $80. Cisco only actually crashed when its PE hit 214. Right now NVIDIA [VERIFY] and Micron [VERIFY] are sitting at PEs of roughly 15 and 5. That is nowhere near bubble territory, especially with AI demand still growing and both companies generating billions in profit. This is not financial advice, but I am watching both names closely. Follow for more breakdowns and comment 'AI' if you want to see what else is on my watchlist."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DgYjJf4x_D0/",
+    "handle": "bdinvestingg",
+    "generatedAt": "2026-12-15T10:57:13.520Z",
+    "format": "Contrarian redirect: call out the crowded trade, introduce a lesser-known vehicle that plays the same theme differently, break down its holdings with one killer stat each, flag the concentration risk, close with comment-bait CTA.",
+    "hookPattern": "Everyone is buying [popular asset] on the dip. But the real exposure might be in [overlooked alternative].",
+    "hook": "Everyone buying Nvidia on the dip might be looking in the wrong country.",
+    "beats": [
+      "EMAG is a brand new ETF holding just three stocks — TSMC, Samsung, and SK Hynix [VERIFY ticker] — all of which have pulled back recently. TSMC produces 90% of the world's advanced chips. SK Hynix says its high bandwidth memory is sold out through 2029. Samsung's 2027 HBM supply is already gone.",
+      "This ETF is concentrated — TSMC at 40%, SK Hynix at 41%, Samsung at 18%. Two countries, three stocks, nearly 80% in two names. High conviction, high risk."
+    ],
+    "cta": "Not financial advice, but I'm watching EMAG. Comment 'chips' and I'll send you my full watchlist for free. Follow for more.",
+    "whyOriginalWorked": "It reframed a familiar crowded trade into a contrarian geographic angle, then backed the thesis with specific sold-out supply stats that made the opportunity feel urgent and concrete.",
+    "fullScript": "Everyone buying Nvidia on the dip might be looking in the wrong country. EMAG is a brand new ETF holding just three stocks — TSMC, Samsung, and SK Hynix [VERIFY ticker] — all down recently. TSMC produces 90% of the world's advanced chips. SK Hynix says its high bandwidth memory is sold out through 2029. Samsung's 2027 HBM supply is already gone. This ETF is concentrated — TSMC at 40%, SK Hynix at 41%, Samsung at 18%. Two countries, three stocks. High conviction, high risk. Not financial advice, but I'm watching EMAG. Comment 'chips' and I'll send you my full watchlist free. Follow for more."
   }
 ]

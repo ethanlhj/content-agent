@@ -1,15 +1,16 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/DgYjJf4x_D0/",
-  "handle": "bdinvestingg",
-  "generatedAt": "2026-12-15T10:57:13.520Z",
-  "format": "Contrarian redirect: call out the crowded trade, introduce a lesser-known vehicle that plays the same theme differently, break down its holdings with one killer stat each, flag the concentration risk, close with comment-bait CTA.",
-  "hookPattern": "Everyone is buying [popular asset] on the dip. But the real exposure might be in [overlooked alternative].",
-  "hook": "Everyone buying Nvidia on the dip might be looking in the wrong country.",
+  "sourceUrl": "https://www.instagram.com/p/Dg8sL0PPt7p/",
+  "handle": "kevvonz",
+  "generatedAt": "2026-12-17T18:33:56.494Z",
+  "format": "Volatility reframe: open with a relatable loss scenario, use 2-3 real historical examples with specific numbers to normalize drawdowns, distinguish bad price action from bad business, close with a mindset principle and CTA.",
+  "hookPattern": "Your portfolio is [negative state] right now. Here is why that might be exactly [unexpected positive framing].",
+  "hook": "Your portfolio being red right now is not the problem you think it is.",
   "beats": [
-    "EMAG is a brand new ETF holding just three stocks — TSMC, Samsung, and SK Hynix [VERIFY ticker] — all of which have pulled back recently. TSMC produces 90% of the world's advanced chips. SK Hynix says its high bandwidth memory is sold out through 2029. Samsung's 2027 HBM supply is already gone.",
-    "This ETF is concentrated — TSMC at 40%, SK Hynix at 41%, Samsung at 18%. Two countries, three stocks, nearly 80% in two names. High conviction, high risk."
+    "Netflix dropped 74% in 2022. Everyone called it dead. It rallied 600% over the next three years. Nvidia, Apple, Amazon, Tesla, all generational companies, all hit 50% plus drawdowns multiple times. These moves look obvious in hindsight.",
+    "The real skill is separating a falling stock price from a falling business. Thousands of companies like Chegg got destroyed by AI and never came back. Not everything recovers, so you have to know what you actually own.",
+    "You cannot build a five-year thesis and judge it on five months of price action. Volatility is the price you pay for outsized returns. Not financial advice, just what I watch and believe."
   ],
-  "cta": "Not financial advice, but I'm watching EMAG. Comment 'chips' and I'll send you my full watchlist for free. Follow for more.",
-  "whyOriginalWorked": "It reframed a familiar crowded trade into a contrarian geographic angle, then backed the thesis with specific sold-out supply stats that made the opportunity feel urgent and concrete.",
-  "fullScript": "Everyone buying Nvidia on the dip might be looking in the wrong country. EMAG is a brand new ETF holding just three stocks — TSMC, Samsung, and SK Hynix [VERIFY ticker] — all down recently. TSMC produces 90% of the world's advanced chips. SK Hynix says its high bandwidth memory is sold out through 2029. Samsung's 2027 HBM supply is already gone. This ETF is concentrated — TSMC at 40%, SK Hynix at 41%, Samsung at 18%. Two countries, three stocks. High conviction, high risk. Not financial advice, but I'm watching EMAG. Comment 'chips' and I'll send you my full watchlist free. Follow for more."
+  "cta": "Follow for more breakdowns like this and comment your portfolio allocation below.",
+  "whyOriginalWorked": "It paired personal loss stories and real percentage numbers with a counterintuitive survivorship bias caveat, making the mindset lesson feel earned rather than preachy.",
+  "fullScript": "Your portfolio being red right now is not the problem you think it is. Netflix dropped 74% in 2022. Everyone called it dead. It rallied 600% over the next three years. Nvidia, Apple, Amazon, Tesla, all generational companies, all hit 50% plus drawdowns multiple times. The real skill is separating a falling stock price from a falling business. Thousands of companies like Chegg got destroyed by AI and never came back. Not everything recovers, so you have to know what you actually own. You cannot build a five-year thesis and judge it on five months of price action. Volatility is the price you pay for outsized returns. Not financial advice, just what I watch and believe. Follow for more breakdowns and comment your allocation below."
 }

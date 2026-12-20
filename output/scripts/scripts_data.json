@@ -941,5 +941,51 @@
     "cta": "Follow for more breakdowns like this and comment your portfolio allocation below.",
     "whyOriginalWorked": "It paired personal loss stories and real percentage numbers with a counterintuitive survivorship bias caveat, making the mindset lesson feel earned rather than preachy.",
     "fullScript": "Your portfolio being red right now is not the problem you think it is. Netflix dropped 74% in 2022. Everyone called it dead. It rallied 600% over the next three years. Nvidia, Apple, Amazon, Tesla, all generational companies, all hit 50% plus drawdowns multiple times. The real skill is separating a falling stock price from a falling business. Thousands of companies like Chegg got destroyed by AI and never came back. Not everything recovers, so you have to know what you actually own. You cannot build a five-year thesis and judge it on five months of price action. Volatility is the price you pay for outsized returns. Not financial advice, just what I watch and believe. Follow for more breakdowns and comment your allocation below."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Dg0LhbEhZH1/",
+    "handle": "bdinvestingg",
+    "generatedAt": "2026-12-20T17:53:26.587Z",
+    "format": "Stat-surprise reveal: open with a jarring number or contrast, explain the mechanism behind it in two beats, close with comment-bait CTA.",
+    "hookPattern": "[Surprising statistic or counterintuitive fact] about [company or asset] that most people are sleeping on.",
+    "hook": "Most retail investors have no idea what is actually happening with [VERIFY: company/ticker from source].",
+    "beats": [
+      "[VERIFY: core stat or data point from source transcript — no audio provided]",
+      "[VERIFY: second fact or mechanism from source transcript]"
+    ],
+    "cta": "Not financial advice, but comment 'watch' below and I will send you exactly what I am watching right now. Follow for more breakdowns.",
+    "whyOriginalWorked": "It led with a number or contrast that created immediate curiosity before the viewer could scroll past.",
+    "fullScript": "NOTE: The source transcript contained only '(upbeat music)' with no spoken content. No facts, tickers, or data points exist to script from. Please supply the actual spoken transcript and I will deliver the full Ethan script immediately."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DhE06Y8yn0n/",
+    "handle": "charan.invests",
+    "generatedAt": "2026-12-20T17:53:52.219Z",
+    "format": "Market signal reveal: open with a binary prediction moment, use one leading stock's earnings reaction as a real-time market health indicator, share personal positioning, discord/community CTA.",
+    "hookPattern": "Tomorrow's open on [stock/ticker] will tell you if this rally is real or a trap.",
+    "hook": "Tomorrow's open on Micron will tell you if this rally is real or just another bear market bounce.",
+    "beats": [
+      "Micron just beat on revenue, beat on earnings, raised guidance, and announced a buyback. That is about as clean an earnings report as you get. The stock still dropped around six percent after hours.",
+      "When the strongest stocks in the market sell off on great news, that is a warning sign. Watch how buyers respond tomorrow. If Micron holds and finds support, the broader market recovery may have legs. If it keeps fading with no one stepping in to buy the dip, this whole move up was likely a trap."
+    ],
+    "cta": "I am watching Micron closely and sharing my updated analysis based on tomorrow's price action. Not financial advice, just what I'm tracking. Comment 'in' and I will send you the link to follow along for free.",
+    "whyOriginalWorked": "It hijacked a live market moment, used one stock as a proxy for the entire market's health, and created urgency by tying the CTA to next-morning price action.",
+    "fullScript": "Tomorrow's open on Micron will tell you if this rally is real or just another bear market bounce. Micron just beat on revenue, beat on earnings, raised guidance, and announced a buyback. That is about as clean an earnings report as you get. The stock still dropped around six percent after hours. When the strongest stocks sell off on great news, that is a warning sign. Watch how buyers respond tomorrow. If Micron holds, the recovery may have legs. If it keeps fading with no one buying the dip, this whole move up was likely a trap. I am sharing my updated analysis based on tomorrow's price action. Not financial advice, just what I'm tracking. Comment 'in' and I will send you the link for free."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DhETqg8h-xc/",
+    "handle": "kevvonz",
+    "generatedAt": "2026-12-20T17:54:10.385Z",
+    "format": "Market recap: open with the big emotional shift, name the top mover with a specific number, give the one catalyst driving it, close with a forward-looking take and follow CTA.",
+    "hookPattern": "We finally got a [positive market event] after [period of pain].",
+    "hook": "The market just had one of its biggest green days in months.",
+    "beats": [
+      "NVIDIA jumped 12% and the S&P 500 gained 3% — those are the two numbers worth knowing from today.",
+      "The move was sparked by US Commerce Secretary Howard Lutnik [VERIFY] testifying in defense of NVIDIA and Jensen Huang [VERIFY]. Government backing of a company that size matters.",
+      "Not financial advice, but I'm watching this space closely heading into 2027 — I think this market still has real setups worth tracking."
+    ],
+    "cta": "Follow for more breakdowns and comment 'portfolio' to see what I'm actually holding.",
+    "whyOriginalWorked": "It paired a relatable emotional hook with a specific catalyst and number, giving viewers both the feeling and the fact in under 30 seconds.",
+    "fullScript": "The market just had one of its biggest green days in months. NVIDIA jumped 12% and the S&P 500 gained 3% — those are the two numbers worth knowing from today. The move was sparked by US Commerce Secretary Howard Lutnik [VERIFY] testifying in defense of NVIDIA and Jensen Huang [VERIFY]. Government backing of a company that size moves markets. Not financial advice, but I'm watching this space closely heading into 2027 — I think real setups are forming. Follow for more breakdowns and comment 'portfolio' to see what I'm actually holding."
   }
 ]

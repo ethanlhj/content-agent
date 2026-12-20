@@ -1,16 +1,16 @@
 {
-  "sourceUrl": "https://www.instagram.com/p/Dg8sL0PPt7p/",
+  "sourceUrl": "https://www.instagram.com/p/DhETqg8h-xc/",
   "handle": "kevvonz",
-  "generatedAt": "2026-12-17T18:33:56.494Z",
-  "format": "Volatility reframe: open with a relatable loss scenario, use 2-3 real historical examples with specific numbers to normalize drawdowns, distinguish bad price action from bad business, close with a mindset principle and CTA.",
-  "hookPattern": "Your portfolio is [negative state] right now. Here is why that might be exactly [unexpected positive framing].",
-  "hook": "Your portfolio being red right now is not the problem you think it is.",
+  "generatedAt": "2026-12-20T17:54:10.385Z",
+  "format": "Market recap: open with the big emotional shift, name the top mover with a specific number, give the one catalyst driving it, close with a forward-looking take and follow CTA.",
+  "hookPattern": "We finally got a [positive market event] after [period of pain].",
+  "hook": "The market just had one of its biggest green days in months.",
   "beats": [
-    "Netflix dropped 74% in 2022. Everyone called it dead. It rallied 600% over the next three years. Nvidia, Apple, Amazon, Tesla, all generational companies, all hit 50% plus drawdowns multiple times. These moves look obvious in hindsight.",
-    "The real skill is separating a falling stock price from a falling business. Thousands of companies like Chegg got destroyed by AI and never came back. Not everything recovers, so you have to know what you actually own.",
-    "You cannot build a five-year thesis and judge it on five months of price action. Volatility is the price you pay for outsized returns. Not financial advice, just what I watch and believe."
+    "NVIDIA jumped 12% and the S&P 500 gained 3% — those are the two numbers worth knowing from today.",
+    "The move was sparked by US Commerce Secretary Howard Lutnik [VERIFY] testifying in defense of NVIDIA and Jensen Huang [VERIFY]. Government backing of a company that size matters.",
+    "Not financial advice, but I'm watching this space closely heading into 2027 — I think this market still has real setups worth tracking."
   ],
-  "cta": "Follow for more breakdowns like this and comment your portfolio allocation below.",
-  "whyOriginalWorked": "It paired personal loss stories and real percentage numbers with a counterintuitive survivorship bias caveat, making the mindset lesson feel earned rather than preachy.",
-  "fullScript": "Your portfolio being red right now is not the problem you think it is. Netflix dropped 74% in 2022. Everyone called it dead. It rallied 600% over the next three years. Nvidia, Apple, Amazon, Tesla, all generational companies, all hit 50% plus drawdowns multiple times. The real skill is separating a falling stock price from a falling business. Thousands of companies like Chegg got destroyed by AI and never came back. Not everything recovers, so you have to know what you actually own. You cannot build a five-year thesis and judge it on five months of price action. Volatility is the price you pay for outsized returns. Not financial advice, just what I watch and believe. Follow for more breakdowns and comment your allocation below."
+  "cta": "Follow for more breakdowns and comment 'portfolio' to see what I'm actually holding.",
+  "whyOriginalWorked": "It paired a relatable emotional hook with a specific catalyst and number, giving viewers both the feeling and the fact in under 30 seconds.",
+  "fullScript": "The market just had one of its biggest green days in months. NVIDIA jumped 12% and the S&P 500 gained 3% — those are the two numbers worth knowing from today. The move was sparked by US Commerce Secretary Howard Lutnik [VERIFY] testifying in defense of NVIDIA and Jensen Huang [VERIFY]. Government backing of a company that size moves markets. Not financial advice, but I'm watching this space closely heading into 2027 — I think real setups are forming. Follow for more breakdowns and comment 'portfolio' to see what I'm actually holding."
 }

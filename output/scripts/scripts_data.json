@@ -1110,5 +1110,68 @@
     "cta": "Not financial advice, but I'm watching this setup closely. Comment 'rally' and follow for more breakdowns.",
     "whyOriginalWorked": "It paired a named seasonal pattern with fresh technical confirmation, making a vague historical trend feel urgent and actionable right now.",
     "fullScript": "The S&P 500 hasn't had a Santa Claus rally in three years. The Nasdaq hasn't had one in five. Historically since 1950, the seasonal low lands around December 15. That low printed last week, right on schedule. The S&P 500 just formed a double bottom and reclaimed the 200-day moving average. The Nasdaq posted its best week recently and semiconductors are holding weekly support. The next level to watch is 5,738 [VERIFY] on the S&P to confirm the move. Not financial advice, but I'm watching this setup closely. Comment 'rally' and follow for more breakdowns."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Df5IVvSy4yS/",
+    "handle": "kevvonz",
+    "generatedAt": "2027-01-01T20:58:08.079Z",
+    "format": "IPO news drop: announce a major upcoming IPO, give valuation context, share a personal stance on IPO investing, reveal a lesser-known way to get exposure, CTA.",
+    "hookPattern": "[Company] is going public at a [X] trillion valuation and everyone is asking if it's a buy.",
+    "hook": "Anthropic is targeting a $1.6 trillion valuation at $80 a share and my inbox is full of people asking if they should buy the IPO.",
+    "beats": [
+      "I watch most IPOs from the sidelines. The hype at open almost always inflates the price and the real opportunity shows up after things settle.",
+      "But here is what most people do not know: you can get exposure to Anthropic right now through perpetual futures, basically a contract where you trade price direction without owning the actual stock."
+    ],
+    "cta": "Not financial advice, just what I am watching. Drop your take below: are you buying Anthropic at IPO or waiting it out? Follow for more breakdowns like this.",
+    "whyOriginalWorked": "It combined a timely news hook with a little-known trading mechanic, making the viewer feel informed and slightly ahead of the crowd.",
+    "fullScript": "Anthropic is targeting a $1.6 trillion valuation at $80 a share and my inbox is full of people asking if they should buy the IPO. I watch most IPOs from the sidelines. The hype at open almost always inflates the price and the real opportunity shows up after things settle. But here is what most people do not know: you can get exposure to Anthropic right now through perpetual futures, basically a contract where you trade price direction without owning the actual stock. Not financial advice, just what I am watching. Drop your take below: are you buying Anthropic at IPO or waiting it out? Follow for more breakdowns like this."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DhnqrFYIJWM/",
+    "handle": "joe.investss",
+    "generatedAt": "2027-01-01T20:58:28.889Z",
+    "format": "Strategy backtest: pitch a simple repeatable rule, show the big wins to build excitement, reveal the catastrophic downside with a real recent example, add a crypto kicker for shock value, tease next year's pick, comment-bait CTA. Filmed as a straight talking-head with no screen share required.",
+    "hookPattern": "This [adjective] strategy turned $[amount] into [outcome] in [timeframe] — but here is why it almost destroyed people this year.",
+    "hook": "This strategy turned $10,000 into over $5,000 in 11 years and it nearly wiped people out in 2024.",
+    "beats": [
+      "Every January you buy the prior year's best S&P 500 stock, hold it 12 months, then rotate. That alone would have put you in AMD at 148%, Nvidia at 171%, and Palantir at 135%.",
+      "This year's pick was Sandis [VERIFY]. By June your $10,000 was worth $17 million. Then Sandis dropped 70% and $12 million vanished in six months. The crypto version of this strategy? Your $10,000 is worth nine cents today.",
+      "For 2027, the strategy points to Moderna [VERIFY], which is already up around 750% this year. Not financial advice — do your own research before touching anything like this."
+    ],
+    "cta": "Comment 'stocks' and I'll send you my full portfolio for free. Follow for more breakdowns like this.",
+    "whyOriginalWorked": "The dramatic reversal from $17 million back to almost nothing creates a genuine emotional gut-punch that stops the scroll.",
+    "fullScript": "This strategy turned $10,000 into over $5,000 in 11 years and it nearly wiped people out in 2024. Every January you buy the prior year's best S&P 500 stock, hold it 12 months, then rotate. That alone would have put you in AMD at 148%, Nvidia at 171%, and Palantir at 135%. This year's pick was Sandis [VERIFY]. By June your $10,000 was worth $17 million. Then Sandis dropped 70% and $12 million vanished in six months. The crypto version? Your $10,000 is worth nine cents today. For 2027 the strategy points to Moderna [VERIFY], already up around 750% this year. Not financial advice — do your own research. Comment 'stocks' and I'll send you my full portfolio for free. Follow for more breakdowns like this."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/DhBAclGIKXZ/",
+    "handle": "joe.investss",
+    "generatedAt": "2027-01-01T20:58:54.019Z",
+    "format": "Tiered scenario breakdown: present 3 escalating versions of the same situation, flip the strategy at each level with a clear reason why, close with comment-bait CTA.",
+    "hookPattern": "Here is how I would invest [amount 1], [amount 2], and [amount 3].",
+    "hook": "My strategy completely flips depending on how much money I'm working with.",
+    "beats": [
+      "At $10,000, I'm buying individual growth stocks. Meta, Nvidia, Micron. The S&P 500 returns about 10% a year, which is only $1,000 on a $10k account. That's not enough. I need growth, even if it means more volatility.",
+      "At $100,000, I shift to 60% ETFs and 40% individual stocks. Now I have real money to protect, so ETFs become the cushion while individual picks still chase upside.",
+      "At a million, I go 100% ETFs like VOO, VTI, or QQQM [VERIFY]. Ten percent on a million is $100,000 a year. The risk profile changes completely."
+    ],
+    "cta": "Not financial advice, just what I'm watching. Comment 'portfolio' and I'll send you my full stock list for free. Follow for more breakdowns.",
+    "whyOriginalWorked": "The ascending dollar amounts create instant relatability and curiosity while the strategy flip at the top tier delivers a genuinely counterintuitive payoff.",
+    "fullScript": "My strategy completely flips depending on how much money I'm working with. At $10,000, I'm buying individual growth stocks. Meta, Nvidia, Micron. The S&P 500 returns about 10% a year, which is only $1,000 on a $10k account. Not enough. I need growth, even with the volatility. At $100,000, I shift to 60% ETFs and 40% individual stocks. Now I have real money to protect. At a million, I go 100% ETFs like VOO, VTI, or QQQM [VERIFY]. Ten percent on a million is $100,000 a year. The risk calculus just changes. Not financial advice, just what I'm watching. Comment 'portfolio' and I'll send you my full stock list free. Follow for more."
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Dg_GrrOxNo5/",
+    "handle": "kevvonz",
+    "generatedAt": "2027-01-01T20:59:21.475Z",
+    "format": "Regret reframe: open with a personal mistake or wasted effort, use a video game or level-up analogy to reframe a common belief, contrast small-capital investing vs. high-income skill building with real numbers, close with a simple actionable takeaway.",
+    "hookPattern": "I wasted [time period] on [skill] when I should have been doing [better alternative] first.",
+    "hook": "If I could restart at 15, I would stop learning stocks and start learning how to make money first.",
+    "beats": [
+      "Investing is a late-game skill. You need capital to make capital matter. Turning one thousand dollars into ten thousand dollars is a 10x return, but it is not life-changing money.",
+      "Turning one hundred thousand dollars into one million dollars, same math, completely different outcome. The variable is starting capital, not skill.",
+      "So right now I am watching people my age scale businesses and land ten-thousand-dollar brand deals or agency clients before they touch a brokerage account. Index funds take 15 minutes to understand. High income skills take years. Do them in the right order."
+    ],
+    "cta": "Not financial advice, but comment 'order' below if you want my breakdown of what to build first, and follow for more.",
+    "whyOriginalWorked": "The video game analogy made an abstract financial concept feel intuitive and relatable to a young audience who already thinks in levels and progression.",
+    "fullScript": "If I could restart at 15, I would stop learning stocks and start learning how to make money first. Investing is a late-game skill. You need capital to make capital matter. Turning one thousand dollars into ten thousand dollars is a 10x return, but it is not life-changing money. Turning one hundred thousand into one million, same math, completely different outcome. The variable is starting capital, not skill. Right now I am watching people my age land ten-thousand-dollar brand deals or sign single agency clients before they touch a brokerage account. Index funds take 15 minutes to understand. High income skills take years. Do them in the right order. Not financial advice, but comment 'order' below if you want my breakdown of what to build first, and follow for more."
   }
 ]
